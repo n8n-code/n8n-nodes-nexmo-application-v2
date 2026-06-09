@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class NexmoApplicationV2 implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'nexmo-application-v2',
+		displayName: 'Nexmo Application V2',
 		name: 'N8nDevNexmoApplicationV2',
 		icon: { light: 'file:./nexmo-application-v2.svg', dark: 'file:./nexmo-application-v2.dark.svg' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'Vonage provides an Application API to allow management of your Vonage Applications',
-		defaults: { name: 'nexmo-application-v2' },
+		defaults: { name: 'Nexmo Application V2' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],
